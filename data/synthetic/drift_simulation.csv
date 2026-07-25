@@ -1,0 +1,16 @@
+user_id,phase,description,first_login_hour,off_hours_ratio,anomaly_score,status,interpretation
+USR-DRIFT-01,Phase 1 (Days 1-15): Normal Baseline,Normal day shift hours (9 AM - 5 PM),9.0,0.0,0.3827759986718018,Normal,Habit matches historical population average.
+USR-DRIFT-01,Phase 2 (Days 16-22): Active Drift,Moved to Night Shift (10 PM - 6 AM),2.0,1.0,0.5230955680326708,Anomaly,False Alarm! Flagged as anomaly due to shift hours change.
+USR-DRIFT-01,Phase 3 (Days 23-30): Adaptive Baseline,Night Shift registered in baseline profile,2.0,1.0,0.3661668976228695,Normal,Profile updated. Behavior recognized as new normal.
+USR-DRIFT-02,Phase 1 (Days 1-15): Normal Baseline,Normal day shift hours (9 AM - 5 PM),9.0,0.0,0.3827759986718018,Normal,Habit matches historical population average.
+USR-DRIFT-02,Phase 2 (Days 16-22): Active Drift,Moved to Night Shift (10 PM - 6 AM),2.0,1.0,0.5230955680326708,Anomaly,False Alarm! Flagged as anomaly due to shift hours change.
+USR-DRIFT-02,Phase 3 (Days 23-30): Adaptive Baseline,Night Shift registered in baseline profile,2.0,1.0,0.3661668976228695,Normal,Profile updated. Behavior recognized as new normal.
+USR-DRIFT-03,Phase 1 (Days 1-15): Normal Baseline,Normal day shift hours (9 AM - 5 PM),9.0,0.0,0.3827759986718018,Normal,Habit matches historical population average.
+USR-DRIFT-03,Phase 2 (Days 16-22): Active Drift,Moved to Night Shift (10 PM - 6 AM),2.0,1.0,0.5230955680326708,Anomaly,False Alarm! Flagged as anomaly due to shift hours change.
+USR-DRIFT-03,Phase 3 (Days 23-30): Adaptive Baseline,Night Shift registered in baseline profile,2.0,1.0,0.3661668976228695,Normal,Profile updated. Behavior recognized as new normal.
+USR-DRIFT-04,Phase 1 (Days 1-15): Normal Baseline,Normal day shift hours (9 AM - 5 PM),9.0,0.0,0.3827759986718018,Normal,Habit matches historical population average.
+USR-DRIFT-04,Phase 2 (Days 16-22): Active Drift,Moved to Night Shift (10 PM - 6 AM),2.0,1.0,0.5230955680326708,Anomaly,False Alarm! Flagged as anomaly due to shift hours change.
+USR-DRIFT-04,Phase 3 (Days 23-30): Adaptive Baseline,Night Shift registered in baseline profile,2.0,1.0,0.3661668976228695,Normal,Profile updated. Behavior recognized as new normal.
+USR-DRIFT-05,Phase 1 (Days 1-15): Normal Baseline,Normal day shift hours (9 AM - 5 PM),9.0,0.0,0.3827759986718018,Normal,Habit matches historical population average.
+USR-DRIFT-05,Phase 2 (Days 16-22): Active Drift,Moved to Night Shift (10 PM - 6 AM),2.0,1.0,0.5230955680326708,Anomaly,False Alarm! Flagged as anomaly due to shift hours change.
+USR-DRIFT-05,Phase 3 (Days 23-30): Adaptive Baseline,Night Shift registered in baseline profile,2.0,1.0,0.3661668976228695,Normal,Profile updated. Behavior recognized as new normal.

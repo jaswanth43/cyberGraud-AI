@@ -1,0 +1,6 @@
+user_id,employee_name,role,department,cold_start_risk_score,is_anomaly,top_contributing_feature,top_feature_deviation,expected_label
+USR-NEW-01,Alice Smith,Employee,HR,21.52252395078093,0,cmd_seq_entropy,-2.6955100083492223,Normal
+USR-NEW-02,Bob Miller,Developer,Engineering,14.5,0,cmd_seq_entropy,-2.306533015842003,Normal
+USR-NEW-03,Charlie Ransom,Employee,Sales,100.0,1,file_count,19.519642300073688,Anomaly (Credential Stuffing/Exfiltration)
+USR-NEW-04,Diana Prince,Admin,IT,14.5,0,max_session_duration,-3.5135135135135136,Normal
+USR-NEW-05,SVC-Billing-Collector,Service Account,Finance,14.5,0,cmd_seq_entropy,-3.5422724584283882,Normal

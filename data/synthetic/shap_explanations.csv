@@ -1,0 +1,101 @@
+user_id,employee_name,role,department,if_anomaly_score,if_is_anomaly,true_label,predicted_attack,top_shap_feature,top_shap_value
+USR-01000,Xavier Rodriguez,Employee,Engineering,0.39778904573407603,0,Privilege Escalation,Unknown,usb_connect_count,0.15171234908513725
+USR-01001,Liam Lee,Edge Device,Operations,0.600338531229712,1,Normal,None,max_session_duration,0.8487537630891893
+USR-01002,Xavier Davis,Employee,Sales,0.3797539343805121,0,Normal,None,resource_diversity,0.15492382942233235
+USR-01003,Henry Chen,Employee,IT,0.416213059883562,0,Credential Stuffing,Unknown,api_count,0.17505528743844478
+USR-01004,Charlie Young,Employee,Sales,0.39247828450573413,0,Normal,None,avg_events_per_day,0.4161654572910629
+USR-01005,Victor Uddin,Employee,Finance,0.3564868900673315,0,Normal,None,usb_connect_count,0.15789346972480417
+USR-01006,Charlie Wang,Developer,IT,0.46107429370763653,0,Normal,None,usb_connect_count,0.7094331045099534
+USR-01007,Rachel Khan,Employee,Sales,0.3606348553851019,0,Normal,None,cmd_seq_entropy,0.1628616015519947
+USR-01008,Quinn Patel,Employee,Security,0.3493026391958116,0,Normal,None,avg_events_per_day,0.17108703359146601
+USR-01009,Yara Quinn,Employee,HR,0.4009375747250009,0,Credential Stuffing,Unknown,max_risk_score,0.18492907566251232
+USR-01010,Maria Smith,Employee,Finance,0.3439366166898637,0,Normal,None,avg_events_per_day,0.18081487274030222
+USR-01011,Jack Smith,Employee,IT,0.3564764605908281,0,Normal,None,last_logout_hour,0.15765526256058365
+USR-01012,Quinn Garcia,Admin,HR,0.5203455349773065,0,Normal,None,avg_session_duration,1.0488213948230258
+USR-01013,Jack Wang,Employee,Engineering,0.4645331585113367,0,Impossible Travel,Unknown,unique_ips,0.930960098747164
+USR-01014,Bob Harris,Employee,Security,0.3719492505032061,0,Normal,None,resource_diversity,0.18408607367426158
+USR-01015,Karen Khan,Employee,Security,0.3691922992742507,0,Normal,None,cmd_seq_entropy,0.2997507691802457
+USR-01016,Paul Patel,Service Account,IT,0.6820817347340801,1,"Credential Stuffing,Device Spoofing",Unknown,unique_devices,0.7462564786011353
+USR-01017,Zoe Ito,Employee,Sales,0.5301159539640796,0,Data Exfiltration,Unknown,mean_risk_score,1.0518855234701185
+USR-01018,Olivia Lee,Employee,Sales,0.5473235748330659,0,"Data Exfiltration,Credential Stuffing",Unknown,unique_resources,0.8170591153029818
+USR-01019,Paul Zhang,Employee,Security,0.3670414808140828,0,Normal,None,last_logout_hour,0.1403323782933876
+USR-01020,Teresa Nelson,Employee,IT,0.3630950242422376,0,Normal,None,last_logout_hour,0.14788777526235208
+USR-01021,Xavier Nelson,Employee,HR,0.3599179437745611,0,Normal,None,file_count,0.20205734623828903
+USR-01022,Eve Vega,Employee,IT,0.40395519849174005,0,Credential Stuffing,Unknown,avg_events_per_day,0.15141799708129838
+USR-01023,Nathan O'Brien,Admin,IT,0.4985872950791733,0,Credential Stuffing,Unknown,avg_session_duration,0.9079309912817553
+USR-01024,Maria Xavier,Employee,Sales,0.38158190154189864,0,Normal,None,resource_diversity,0.18098585579078644
+USR-01025,Uma Khan,Employee,HR,0.4302208057736204,0,Normal,None,avg_events_per_day,0.5080789189110511
+USR-01026,Rachel Vega,Employee,Finance,0.40381388229387827,0,Normal,None,avg_events_per_day,0.3239691630215384
+USR-01027,Henry Rodriguez,Employee,Finance,0.4682539050789239,0,Credential Stuffing,Unknown,unique_ips,0.6868319328082726
+USR-01028,Eve Young,Service Account,IT,0.5914777502894866,1,Normal,None,max_session_duration,0.9238246903964318
+USR-01029,Bob Lee,Developer,Finance,0.46873932704038773,0,Normal,None,usb_connect_count,0.8661384924617596
+USR-01030,Victor Johnson,Employee,Security,0.3521538182045192,0,Normal,None,total_events,0.15249632256105541
+USR-01031,Olivia Garcia,Developer,Sales,0.5917549578915366,1,"Credential Stuffing,Device Spoofing",Unknown,unique_devices,1.0503612773306668
+USR-01032,Bob Davis,Employee,IT,0.40126425309579655,0,Credential Stuffing,Unknown,avg_events_per_day,0.2128375678951852
+USR-01033,Yara Lee,Employee,Finance,0.42911270070443686,0,Credential Stuffing,Unknown,avg_events_per_day,0.3168031881772913
+USR-01034,Samuel Rodriguez,Employee,Finance,0.3690786738168126,0,Normal,None,last_logout_hour,0.1455299133155495
+USR-01035,Bob Smith,Employee,IT,0.40348597844123213,0,Privilege Escalation,Unknown,sum_risk_score,0.2920448399474844
+USR-01036,Yara Zhang,Employee,IT,0.3760171197797541,0,Normal,None,last_logout_hour,0.14163002292625607
+USR-01037,Jack Smith,Employee,HR,0.39380360629860994,0,Credential Stuffing,Unknown,avg_events_per_day,0.172537238385994
+USR-01038,Victor Quinn,Employee,IT,0.3614239843751243,0,Normal,None,last_logout_hour,0.1508615552727133
+USR-01039,Wendy Chen,Developer,Sales,0.49442244498007865,0,Normal,None,usb_connect_count,1.0002278093248607
+USR-01040,Olivia Harris,Employee,Engineering,0.5911390381019377,1,"Credential Stuffing,Data Exfiltration",Unknown,mean_risk_score,0.8665002327458933
+USR-01041,Iris Martinez,Employee,Finance,0.3803809935063756,0,Normal,None,file_count,0.15701132110552862
+USR-01042,Henry Martinez,Employee,Security,0.3818463064456283,0,Normal,None,file_count,0.3571165067655966
+USR-01043,Iris Zhang,Employee,Engineering,0.3955992052577664,0,Credential Stuffing,Unknown,avg_events_per_day,0.18951489660772494
+USR-01044,Xavier Lee,Employee,Sales,0.3639110929310889,0,Normal,None,last_logout_hour,0.1473736775573343
+USR-01045,Rachel Chen,Employee,Security,0.3649281568391575,0,Normal,None,cmd_seq_entropy,0.2918557819374837
+USR-01046,Karen Foster,Employee,IT,0.35439422465497666,0,Normal,None,avg_events_per_day,0.18537848856300115
+USR-01047,Diana Ito,Employee,IT,0.4041241904441714,0,Normal,None,total_events,0.40927905375603585
+USR-01048,Xavier Thompson,Employee,Sales,0.41686501981305185,0,Insider Drift,Unknown,resource_diversity,0.203699095454067
+USR-01049,Jack Evans,Employee,HR,0.37809929544386794,0,Credential Stuffing,Unknown,avg_events_per_day,0.15890034678624942
+USR-01050,Frank Thompson,Employee,Engineering,0.5750546093183885,0,Brute Force,Unknown,failed_login_count,0.8451585117867216
+USR-01051,Grace Patel,Employee,IT,0.44181701575076443,0,Normal,None,avg_events_per_day,0.7849024331162218
+USR-01052,Eve Patel,Employee,IT,0.3765052965855184,0,Normal,None,cmd_seq_entropy,0.3538517490681261
+USR-01053,Diana Harris,Employee,HR,0.3855044981026538,0,Normal,None,file_count,0.3384128434304148
+USR-01054,Alice Wang,Employee,Sales,0.3850650894625768,0,Normal,None,cmd_seq_entropy,0.43893399377469905
+USR-01055,Xavier Khan,Service Account,IT,0.5971730311027974,1,Normal,None,max_session_duration,0.886007649715757
+USR-01056,Henry Quinn,Edge Device,Operations,0.5895929315019889,1,Normal,None,max_session_duration,0.8964791161310859
+USR-01057,Charlie Wang,Employee,IT,0.3558247694113425,0,Normal,None,avg_events_per_day,0.16722356647951528
+USR-01058,Olivia Evans,Employee,IT,0.3680713292435421,0,Normal,None,last_logout_hour,0.1560873177042231
+USR-01059,Samuel Anderson,Employee,Sales,0.38738576734168356,0,Normal,None,file_count,0.332030666610226
+USR-01060,Eve Foster,Developer,Security,0.4716856832808477,0,Normal,None,usb_connect_count,0.6387467414629646
+USR-01061,Karen Ito,Employee,IT,0.36968160768424024,0,Normal,None,unique_resources,0.2532395403389819
+USR-01062,Victor Ito,Employee,Finance,0.57969894890919,0,Brute Force,Unknown,failed_login_count,1.2093739697127603
+USR-01063,Xavier Zhang,Employee,Engineering,0.4123211513991762,0,Normal,None,cmd_seq_entropy,0.8417259696451947
+USR-01064,Xavier O'Brien,Employee,Sales,0.3578771312191488,0,Normal,None,last_logout_hour,0.14891329703852535
+USR-01065,Frank Smith,Employee,Finance,0.3601714866484419,0,Normal,None,avg_events_per_day,0.186322287498042
+USR-01066,Paul Johnson,Employee,HR,0.4073960329026342,0,Normal,None,http_count,0.36453249036567287
+USR-01067,Karen Wang,Employee,HR,0.5159628180530561,0,Credential Stuffing,Unknown,unique_ips,1.0112045930093154
+USR-01068,Victor Evans,Developer,Finance,0.5874564612672935,1,Credential Stuffing,Unknown,usb_connect_count,0.5908947527594864
+USR-01069,Iris Quinn,Developer,Engineering,0.5078268403307797,0,Credential Stuffing,Unknown,usb_connect_count,0.9725517831020989
+USR-01070,Maria Martinez,Employee,Sales,0.46208331880179204,0,Credential Stuffing,Unknown,unique_ips,0.795998482843861
+USR-01071,Iris Baker,Employee,Sales,0.39087270019053616,0,Credential Stuffing,Unknown,avg_events_per_day,0.14585263439454138
+USR-01072,Diana Ito,Employee,Finance,0.3677267728379306,0,Normal,None,last_logout_hour,0.14539289764594288
+USR-01073,Diana Young,Employee,IT,0.3736879125799161,0,Normal,None,last_logout_hour,0.144999463413842
+USR-01074,Frank Foster,Developer,Security,0.4873762361491853,0,Normal,None,http_count,0.5029349911003373
+USR-01075,Zoe Davis,Employee,Sales,0.37068983196040256,0,Normal,None,usb_connect_count,0.18444765844848007
+USR-01076,Wendy Chen,Employee,Sales,0.36459127769289323,0,Normal,None,max_session_duration,0.13249228787608444
+USR-01077,Diana Garcia,Admin,IT,0.5008400715316322,0,Credential Stuffing,Unknown,avg_session_duration,0.9039474659785628
+USR-01078,Yara Smith,Employee,IT,0.45517849564574375,0,"Credential Stuffing,Insider Drift",Unknown,unique_ips,0.7279571366170421
+USR-01079,Uma Martinez,Employee,Security,0.4504081957801568,0,Credential Stuffing,Unknown,http_count,0.36192445249995214
+USR-01080,Samuel Uddin,Employee,Security,0.4796468640676802,0,Device Spoofing,Unknown,unique_devices,1.4955705397156998
+USR-01081,Paul Young,Employee,Sales,0.3515322023889074,0,Normal,None,avg_events_per_day,0.1735692923911847
+USR-01082,Eve Patel,Employee,Finance,0.40535459962438775,0,Insider Drift,Unknown,label,0.16318302473518997
+USR-01083,Iris Foster,Edge Device,Operations,0.6253963537394994,1,Credential Stuffing,Unknown,max_session_duration,0.7727665795548819
+USR-01084,Henry Garcia,Service Account,IT,0.6301862536052776,1,Credential Stuffing,Unknown,max_session_duration,0.7128507719701156
+USR-01085,Nathan Garcia,Employee,HR,0.5709761777146027,0,Low-and-Slow Exfiltration,Unknown,unique_resources,0.9238009244482964
+USR-01086,Victor Thompson,Employee,Security,0.3934185282548361,0,Normal,None,avg_events_per_day,0.28545163274975494
+USR-01087,Yara Chen,Employee,Engineering,0.3586136790858247,0,Normal,None,last_logout_hour,0.1567595233069733
+USR-01088,Nathan Zhang,Employee,Security,0.5713663909360142,0,Data Exfiltration,Unknown,mean_risk_score,1.030060637728311
+USR-01089,Grace Khan,Employee,Sales,0.3647092045260696,0,Normal,None,avg_events_per_day,0.1724203726882115
+USR-01090,Iris Smith,Admin,Engineering,0.49697497261279683,0,Credential Stuffing,Unknown,avg_session_duration,0.9059191450756043
+USR-01091,Iris Rodriguez,Employee,Security,0.39842666607303673,0,Credential Stuffing,Unknown,resource_diversity,0.15804105122108011
+USR-01092,Teresa Ito,Employee,IT,0.39587198318697053,0,Credential Stuffing,Unknown,avg_events_per_day,0.21249047742108815
+USR-01093,Jack Harris,Employee,Engineering,0.40962256000457303,0,Normal,None,api_count,0.34711637379368765
+USR-01094,Bob Vega,Employee,Finance,0.3701434184492859,0,Normal,None,cmd_seq_entropy,0.33683739966945725
+USR-01095,Bob Harris,Employee,Engineering,0.3861548756943171,0,Credential Stuffing,Unknown,avg_events_per_day,0.2167539578396827
+USR-01096,Teresa Rodriguez,Employee,IT,0.3569406116662882,0,Normal,None,max_session_duration,0.13605516551993788
+USR-01097,Yara Evans,Employee,Security,0.35799326773201284,0,Normal,None,last_logout_hour,0.1556730652973056
+USR-01098,Olivia Thompson,Employee,Engineering,0.42789461316754085,0,Credential Stuffing,Unknown,login_count,0.16348715353757143
+USR-01099,Wendy Uddin,Employee,HR,0.35747495557674214,0,Normal,None,last_logout_hour,0.14423405662644653

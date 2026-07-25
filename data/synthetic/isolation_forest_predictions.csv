@@ -1,0 +1,101 @@
+user_id,employee_name,role,department,office_location,is_normal,is_anomaly,anomaly_score,true_label,attack_type,total_events,max_risk_score,mean_risk_score
+USR-01016,Paul Patel,Service Account,IT,London,0,1,0.6820817347340801,1,"Credential Stuffing,Device Spoofing",547,80.0,0.4296160877513711
+USR-01084,Henry Garcia,Service Account,IT,San Francisco,0,1,0.6301862536052776,1,Credential Stuffing,548,80.0,0.437956204379562
+USR-01083,Iris Foster,Edge Device,Operations,Tokyo,0,1,0.6253963537394994,1,Credential Stuffing,579,80.0,0.4145077720207253
+USR-01001,Liam Lee,Edge Device,Operations,Tokyo,0,1,0.600338531229712,0,Normal,569,0.0,0.0
+USR-01055,Xavier Khan,Service Account,IT,London,0,1,0.5971730311027974,0,Normal,574,0.0,0.0
+USR-01031,Olivia Garcia,Developer,Sales,London,0,1,0.5917549578915366,1,"Credential Stuffing,Device Spoofing",584,80.0,0.5393835616438356
+USR-01028,Eve Young,Service Account,IT,London,0,1,0.5914777502894866,0,Normal,588,0.0,0.0
+USR-01040,Olivia Harris,Employee,Engineering,San Francisco,0,1,0.5911390381019377,1,"Credential Stuffing,Data Exfiltration",623,95.0,8.491171749598715
+USR-01056,Henry Quinn,Edge Device,Operations,London,0,1,0.5895929315019889,0,Normal,597,0.0,0.0
+USR-01068,Victor Evans,Developer,Finance,London,0,1,0.5874564612672935,1,Credential Stuffing,553,80.0,0.8679927667269439
+USR-01062,Victor Ito,Employee,Finance,Tokyo,1,0,0.57969894890919,1,Brute Force,601,85.0,2.8286189683860234
+USR-01050,Frank Thompson,Employee,Engineering,Singapore,1,0,0.5750546093183885,1,Brute Force,616,85.0,2.345779220779221
+USR-01088,Nathan Zhang,Employee,Security,London,1,0,0.5713663909360142,1,Data Exfiltration,597,95.0,9.229480737018426
+USR-01085,Nathan Garcia,Employee,HR,London,1,0,0.5709761777146027,1,Low-and-Slow Exfiltration,630,65.0,5.880952380952381
+USR-01018,Olivia Lee,Employee,Sales,London,1,0,0.5473235748330659,1,"Data Exfiltration,Credential Stuffing",597,95.0,8.224455611390285
+USR-01017,Zoe Ito,Employee,Sales,San Francisco,1,0,0.5301159539640796,1,Data Exfiltration,602,95.0,8.99501661129568
+USR-01012,Quinn Garcia,Admin,HR,Singapore,1,0,0.5203455349773065,0,Normal,569,0.0,0.0
+USR-01067,Karen Wang,Employee,HR,Singapore,1,0,0.5159628180530561,1,Credential Stuffing,582,95.0,1.1769759450171822
+USR-01069,Iris Quinn,Developer,Engineering,San Francisco,1,0,0.5078268403307797,1,Credential Stuffing,575,80.0,0.2782608695652174
+USR-01077,Diana Garcia,Admin,IT,London,1,0,0.5008400715316322,1,Credential Stuffing,578,80.0,0.2768166089965398
+USR-01023,Nathan O'Brien,Admin,IT,New York,1,0,0.4985872950791733,1,Credential Stuffing,604,80.0,0.3973509933774834
+USR-01090,Iris Smith,Admin,Engineering,New York,1,0,0.49697497261279683,1,Credential Stuffing,587,95.0,0.434412265758092
+USR-01039,Wendy Chen,Developer,Sales,New York,1,0,0.49442244498007865,0,Normal,590,0.0,0.0
+USR-01074,Frank Foster,Developer,Security,Tokyo,1,0,0.4873762361491853,0,Normal,541,0.0,0.0
+USR-01080,Samuel Uddin,Employee,Security,San Francisco,1,0,0.4796468640676802,1,Device Spoofing,581,75.0,0.1290877796901893
+USR-01060,Eve Foster,Developer,Security,Tokyo,1,0,0.4716856832808477,0,Normal,550,0.0,0.0
+USR-01029,Bob Lee,Developer,Finance,Singapore,1,0,0.46873932704038773,0,Normal,566,0.0,0.0
+USR-01027,Henry Rodriguez,Employee,Finance,Singapore,1,0,0.4682539050789239,1,Credential Stuffing,607,95.0,0.5518945634266886
+USR-01013,Jack Wang,Employee,Engineering,New York,1,0,0.4645331585113367,1,Impossible Travel,608,90.0,0.2302631578947368
+USR-01070,Maria Martinez,Employee,Sales,London,1,0,0.46208331880179204,1,Credential Stuffing,601,80.0,0.5324459234608985
+USR-01006,Charlie Wang,Developer,IT,Singapore,1,0,0.46107429370763653,0,Normal,563,0.0,0.0
+USR-01078,Yara Smith,Employee,IT,Singapore,1,0,0.45517849564574375,1,"Credential Stuffing,Insider Drift",592,80.0,0.7263513513513513
+USR-01079,Uma Martinez,Employee,Security,Singapore,1,0,0.4504081957801568,1,Credential Stuffing,550,95.0,0.3181818181818182
+USR-01051,Grace Patel,Employee,IT,San Francisco,1,0,0.44181701575076443,0,Normal,635,0.0,0.0
+USR-01025,Uma Khan,Employee,HR,Tokyo,1,0,0.4302208057736204,0,Normal,518,0.0,0.0
+USR-01033,Yara Lee,Employee,Finance,London,1,0,0.42911270070443686,1,Credential Stuffing,536,80.0,0.2985074626865671
+USR-01098,Olivia Thompson,Employee,Engineering,San Francisco,1,0,0.42789461316754085,1,Credential Stuffing,550,80.0,0.4363636363636363
+USR-01048,Xavier Thompson,Employee,Sales,Tokyo,1,0,0.41686501981305185,1,Insider Drift,550,45.0,0.5727272727272728
+USR-01003,Henry Chen,Employee,IT,Tokyo,1,0,0.416213059883562,1,Credential Stuffing,558,95.0,0.4569892473118279
+USR-01063,Xavier Zhang,Employee,Engineering,Singapore,1,0,0.4123211513991762,0,Normal,556,0.0,0.0
+USR-01093,Jack Harris,Employee,Engineering,San Francisco,1,0,0.40962256000457303,0,Normal,541,0.0,0.0
+USR-01066,Paul Johnson,Employee,HR,San Francisco,1,0,0.4073960329026342,0,Normal,532,0.0,0.0
+USR-01082,Eve Patel,Employee,Finance,Tokyo,1,0,0.40535459962438775,1,Insider Drift,561,45.0,0.5614973262032086
+USR-01047,Diana Ito,Employee,IT,Tokyo,1,0,0.4041241904441714,0,Normal,520,0.0,0.0
+USR-01022,Eve Vega,Employee,IT,London,1,0,0.40395519849174005,1,Credential Stuffing,594,95.0,0.2946127946127946
+USR-01026,Rachel Vega,Employee,Finance,New York,1,0,0.40381388229387827,0,Normal,533,0.0,0.0
+USR-01035,Bob Smith,Employee,IT,London,1,0,0.40348597844123213,1,Privilege Escalation,575,88.0,1.2243478260869565
+USR-01032,Bob Davis,Employee,IT,San Francisco,1,0,0.40126425309579655,1,Credential Stuffing,580,80.0,0.4137931034482758
+USR-01009,Yara Quinn,Employee,HR,San Francisco,1,0,0.4009375747250009,1,Credential Stuffing,590,95.0,0.4576271186440678
+USR-01091,Iris Rodriguez,Employee,Security,San Francisco,1,0,0.39842666607303673,1,Credential Stuffing,601,95.0,0.4242928452579035
+USR-01000,Xavier Rodriguez,Employee,Engineering,San Francisco,1,0,0.39778904573407603,1,Privilege Escalation,559,88.0,0.9445438282647584
+USR-01092,Teresa Ito,Employee,IT,London,1,0,0.39587198318697053,1,Credential Stuffing,578,80.0,0.4152249134948096
+USR-01043,Iris Zhang,Employee,Engineering,Singapore,1,0,0.3955992052577664,1,Credential Stuffing,576,80.0,0.2777777777777778
+USR-01037,Jack Smith,Employee,HR,London,1,0,0.39380360629860994,1,Credential Stuffing,587,80.0,0.4088586030664395
+USR-01086,Victor Thompson,Employee,Security,New York,1,0,0.3934185282548361,0,Normal,530,0.0,0.0
+USR-01004,Charlie Young,Employee,Sales,New York,1,0,0.39247828450573413,0,Normal,614,0.0,0.0
+USR-01071,Iris Baker,Employee,Sales,London,1,0,0.39087270019053616,1,Credential Stuffing,600,80.0,0.2666666666666666
+USR-01059,Samuel Anderson,Employee,Sales,Singapore,1,0,0.38738576734168356,0,Normal,560,0.0,0.0
+USR-01095,Bob Harris,Employee,Engineering,Singapore,1,0,0.3861548756943171,1,Credential Stuffing,576,95.0,0.4427083333333333
+USR-01053,Diana Harris,Employee,HR,San Francisco,1,0,0.3855044981026538,0,Normal,553,0.0,0.0
+USR-01054,Alice Wang,Employee,Sales,London,1,0,0.3850650894625768,0,Normal,585,0.0,0.0
+USR-01042,Henry Martinez,Employee,Security,San Francisco,1,0,0.3818463064456283,0,Normal,546,0.0,0.0
+USR-01024,Maria Xavier,Employee,Sales,Singapore,1,0,0.38158190154189864,0,Normal,568,0.0,0.0
+USR-01041,Iris Martinez,Employee,Finance,New York,1,0,0.3803809935063756,0,Normal,592,0.0,0.0
+USR-01002,Xavier Davis,Employee,Sales,London,1,0,0.3797539343805121,0,Normal,599,0.0,0.0
+USR-01049,Jack Evans,Employee,HR,Singapore,1,0,0.37809929544386794,1,Credential Stuffing,594,80.0,0.2693602693602693
+USR-01052,Eve Patel,Employee,IT,New York,1,0,0.3765052965855184,0,Normal,545,0.0,0.0
+USR-01036,Yara Zhang,Employee,IT,Tokyo,1,0,0.3760171197797541,0,Normal,552,0.0,0.0
+USR-01073,Diana Young,Employee,IT,San Francisco,1,0,0.3736879125799161,0,Normal,603,0.0,0.0
+USR-01014,Bob Harris,Employee,Security,Tokyo,1,0,0.3719492505032061,0,Normal,599,0.0,0.0
+USR-01075,Zoe Davis,Employee,Sales,New York,1,0,0.37068983196040256,0,Normal,555,0.0,0.0
+USR-01094,Bob Vega,Employee,Finance,Singapore,1,0,0.3701434184492859,0,Normal,587,0.0,0.0
+USR-01061,Karen Ito,Employee,IT,New York,1,0,0.36968160768424024,0,Normal,586,0.0,0.0
+USR-01015,Karen Khan,Employee,Security,Tokyo,1,0,0.3691922992742507,0,Normal,570,0.0,0.0
+USR-01034,Samuel Rodriguez,Employee,Finance,New York,1,0,0.3690786738168126,0,Normal,541,0.0,0.0
+USR-01058,Olivia Evans,Employee,IT,San Francisco,1,0,0.3680713292435421,0,Normal,588,0.0,0.0
+USR-01072,Diana Ito,Employee,Finance,Tokyo,1,0,0.3677267728379306,0,Normal,605,0.0,0.0
+USR-01019,Paul Zhang,Employee,Security,San Francisco,1,0,0.3670414808140828,0,Normal,561,0.0,0.0
+USR-01045,Rachel Chen,Employee,Security,New York,1,0,0.3649281568391575,0,Normal,582,0.0,0.0
+USR-01089,Grace Khan,Employee,Sales,San Francisco,1,0,0.3647092045260696,0,Normal,571,0.0,0.0
+USR-01076,Wendy Chen,Employee,Sales,Singapore,1,0,0.36459127769289323,0,Normal,551,0.0,0.0
+USR-01044,Xavier Lee,Employee,Sales,San Francisco,1,0,0.3639110929310889,0,Normal,561,0.0,0.0
+USR-01020,Teresa Nelson,Employee,IT,Tokyo,1,0,0.3630950242422376,0,Normal,558,0.0,0.0
+USR-01038,Victor Quinn,Employee,IT,London,1,0,0.3614239843751243,0,Normal,551,0.0,0.0
+USR-01007,Rachel Khan,Employee,Sales,London,1,0,0.3606348553851019,0,Normal,582,0.0,0.0
+USR-01065,Frank Smith,Employee,Finance,New York,1,0,0.3601714866484419,0,Normal,571,0.0,0.0
+USR-01021,Xavier Nelson,Employee,HR,London,1,0,0.3599179437745611,0,Normal,579,0.0,0.0
+USR-01087,Yara Chen,Employee,Engineering,New York,1,0,0.3586136790858247,0,Normal,590,0.0,0.0
+USR-01097,Yara Evans,Employee,Security,London,1,0,0.35799326773201284,0,Normal,590,0.0,0.0
+USR-01064,Xavier O'Brien,Employee,Sales,San Francisco,1,0,0.3578771312191488,0,Normal,560,0.0,0.0
+USR-01099,Wendy Uddin,Employee,HR,New York,1,0,0.35747495557674214,0,Normal,567,0.0,0.0
+USR-01096,Teresa Rodriguez,Employee,IT,New York,1,0,0.3569406116662882,0,Normal,561,0.0,0.0
+USR-01005,Victor Uddin,Employee,Finance,London,1,0,0.3564868900673315,0,Normal,563,0.0,0.0
+USR-01011,Jack Smith,Employee,IT,New York,1,0,0.3564764605908281,0,Normal,573,0.0,0.0
+USR-01057,Charlie Wang,Employee,IT,San Francisco,1,0,0.3558247694113425,0,Normal,584,0.0,0.0
+USR-01046,Karen Foster,Employee,IT,Singapore,1,0,0.35439422465497666,0,Normal,572,0.0,0.0
+USR-01030,Victor Johnson,Employee,Security,New York,1,0,0.3521538182045192,0,Normal,567,0.0,0.0
+USR-01081,Paul Young,Employee,Sales,Tokyo,1,0,0.3515322023889074,0,Normal,575,0.0,0.0
+USR-01008,Quinn Patel,Employee,Security,Tokyo,1,0,0.3493026391958116,0,Normal,572,0.0,0.0
+USR-01010,Maria Smith,Employee,Finance,Tokyo,1,0,0.3439366166898637,0,Normal,579,0.0,0.0
